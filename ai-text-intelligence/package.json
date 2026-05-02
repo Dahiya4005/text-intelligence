@@ -1,0 +1,17 @@
+{
+  "name": "ai-text-intelligence",
+  "version": "1.0.0",
+  "description": "Text Intelligence API with summarization, sentiment, and keyword extraction.",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test:smoke": "node scripts/smoke-test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {}
+}
